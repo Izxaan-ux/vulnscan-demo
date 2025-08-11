@@ -1,0 +1,5 @@
+database:
+  user: root
+  password: password123
+debug: true
+allow_insecure_connections: true
